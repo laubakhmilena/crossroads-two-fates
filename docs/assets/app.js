@@ -36,7 +36,7 @@ for (const button of filters) button.addEventListener('click', () => {
     other.classList.toggle('active', other === button);
     other.setAttribute('aria-pressed', String(other === button));
   }
-  for (const item of items) item.hidden = button.dataset.filter !== 'all' && item.dataset.category !== button.dataset.filter;
+  for (const item of items) item.hidden = button.dataset.filter !== 'all' && (button.dataset.filter === 'characters' ? item.dataset.category !== 'characters' || item.dataset.kind !== 'model' : item.dataset.category !== button.dataset.filter && item.dataset.kind !== button.dataset.filter);
   if (galleryCount) galleryCount.textContent = shownItems().length + ' из ' + items.length;
 });
 for (const item of items) item.addEventListener('click', () => {

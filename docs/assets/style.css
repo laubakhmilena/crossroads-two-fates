@@ -152,3 +152,10 @@ dialog#lightbox img{width:100%;height:min(64dvh,620px);max-height:none;object-fi
 .portfolio-facts dd{font-size:.92rem}
 @media (max-width:750px){.portfolio-heading,.portfolio-facts{grid-template-columns:1fr}.portfolio-heading .lead{max-width:none}.portfolio-facts{gap:14px}}
 @media (max-width:520px){.portfolio-media{grid-template-columns:1fr}.portfolio-render{aspect-ratio:1}}
+
+/* Use the original renders without cropping character silhouettes. */
+.model-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:end}
+.model-pair img{aspect-ratio:3/4;max-height:430px;object-fit:contain;background:#e4d3bf}
+.model-pair figcaption{font-size:.77rem;line-height:1.45}
+.gallery .filters{flex-wrap:wrap;column-gap:clamp(12px,2.4vw,26px);row-gap:0}
+@media(max-width:580px){.model-pair img{max-height:260px}}
