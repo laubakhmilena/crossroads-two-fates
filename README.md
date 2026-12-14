@@ -2,7 +2,9 @@
 
 ![Промосайт Crossroads на компьютере](screenshots/site-desktop.webp)
 
-[Открыть промосайт](https://laubakhmilena.github.io/crossroads-two-fates/) · [Мобильный экран](screenshots/site-mobile.webp) · [Новый раздел с кадрами Unity и Blender](screenshots/site-portfolio-desktop.webp)
+## Быстрые ссылки
+
+[Открыть сайт](https://laubakhmilena.github.io/crossroads-two-fates/) · [Галерея](https://laubakhmilena.github.io/crossroads-two-fates/#gallery) · [Дневник разработки](https://laubakhmilena.github.io/crossroads-two-fates/#journal) · [Страница игры](https://github.com/laubakhmilena/laubakhmilena/blob/main/projects/crossroads-two-fates/README.md) · [Модели Blender](https://github.com/laubakhmilena/Blender/blob/main/crossroads-two-fates/README.md)
 
 ## Работа над проектом
 
@@ -28,7 +30,10 @@
 3. Откройте http://127.0.0.1:8000/; панель находится по адресу `/admin.php`. Без переменной вход отключён. База `data/journal.sqlite` создаётся автоматически. Для сохранения данных каталог `data` должен быть доступен для записи процессу PHP.
 4. Не используйте встроенный сервер для публичного размещения. На хостинге обязательно включите HTTPS, настройте переменную окружения и запретите веб-доступ ко всему каталогу `data` (для Apache предусмотрен `.htaccess`; для Nginx требуется отдельное правило). Ограничьте доступ к панели и настройте защиту от перебора паролей на уровне сервера.
 
-## Изображения и ограничения текущей версии
+## Галерея и ограничения текущей версии
+
+[Мобильный экран](screenshots/site-mobile.webp) · [Кадры Unity и Blender](screenshots/site-portfolio-desktop.webp)
+
 
 На опубликованной версии в разделе «Герои и спутники» показаны рабочие рендеры Ивана, Волка и Бабы-яги из репозитория Blender. В галерее также есть модели Избушки, камня и двух деревьев. Вкладка «Концепты» содержит иллюстрации для сравнения, а не изображения готовых моделей. Оригинальные файлы Blender не изменены. Обложка предоставлена автором и показывает концепт игрового меню; нарисованные в ней кнопки не являются элементами управления сайтом. Визуальный прототип меню и запланированные механики не представлены как готовая игра.
 
