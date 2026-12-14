@@ -1,10 +1,16 @@
 # Crossroads: Two Fates — сайт проекта
 
+**Нарративный дизайн · первая глава в разработке**
+
+[Разбор сюжетной развилки](https://github.com/laubakhmilena/laubakhmilena/blob/portfolio-design/projects/crossroads-two-fates/README.md) · [Портфолио](https://github.com/laubakhmilena/laubakhmilena/blob/portfolio-design/README.md)
+
+Я придумала первую главу об исчезающих дорогах. Иван ищет путь к деревне, Баба-яга выясняет, что удерживает печать у распутья. Здесь я показываю материалы разработки, рендеры и кадры тестовой сцены Unity. Игровое прохождение на сайте недоступно.
+
 ![Промосайт Crossroads на компьютере](screenshots/site-desktop.webp)
 
 ## Быстрые ссылки
 
-[Открыть сайт](https://laubakhmilena.github.io/crossroads-two-fates/) · [Галерея](https://laubakhmilena.github.io/crossroads-two-fates/#gallery) · [Дневник разработки](https://laubakhmilena.github.io/crossroads-two-fates/#journal) · [Страница игры](https://github.com/laubakhmilena/laubakhmilena/blob/main/projects/crossroads-two-fates/README.md) · [Модели Blender](https://github.com/laubakhmilena/Blender/blob/main/crossroads-two-fates/README.md)
+[Открыть сайт](https://laubakhmilena.github.io/crossroads-two-fates/) · [Галерея](https://laubakhmilena.github.io/crossroads-two-fates/#gallery) · [Дневник разработки](https://laubakhmilena.github.io/crossroads-two-fates/#journal) · [Страница игры](https://github.com/laubakhmilena/laubakhmilena/blob/portfolio-design/projects/crossroads-two-fates/README.md) · [Модели Blender](https://github.com/laubakhmilena/Blender/blob/main/crossroads-two-fates/README.md)
 
 ## Работа над проектом
 
@@ -12,7 +18,7 @@
 
 ## Версии сайта
 
-- **Онлайн-демо.** GitHub Pages публикует содержимое папки `docs/`. В демо работают меню, переключение героев, галерея и раздел портфолио с кадрами Unity r6, подлинными рабочими рендерами Blender и отдельно подписанными концептами. Дневник содержит подготовленные статьи. PHP, SQLite и административная панель доступны в серверной версии.
+- **Промосайт.** GitHub Pages публикует содержимое папки `docs/`. На сайте работают меню, переключение героев, галерея и раздел портфолио с кадрами Unity r6, подлинными рабочими рендерами Blender и отдельно подписанными концептами. Дневник содержит подготовленные статьи. PHP, SQLite и административная панель доступны в серверной версии.
 - **Серверная версия.** Исходники находятся в корне репозитория. Инструкция запуска приведена ниже.
 
 Создатель игры — Лаубах Милена Руслановна, [milkit737@gmail.com](mailto:milkit737@gmail.com).
@@ -39,8 +45,8 @@
 
 ## Настройки публикации
 
-Текущее демо публикуется из `main` → `/docs` через GitHub Pages. Это промосайт, не онлайн-версия Unity-игры.
+Промосайт публикуется из `main` → `/docs` через GitHub Pages. Игровые сборки Unity на сайте не размещены.
 
-## Для защиты
+## Устройство серверной версии
 
 `index.php` формирует публичную страницу и читает дневник; `admin.php` обрабатывает формы входа и CRUD; `bootstrap.php` содержит подключение PDO, безопасный вывод и CSRF; `assets/app.js` отвечает за меню, персонажей, фильтры и полноэкранный просмотр. `router.php` защищает каталог данных при локальном запуске. Доступность: клавиатурное управление, подписи изображений, фокус и адаптивная вёрстка.
